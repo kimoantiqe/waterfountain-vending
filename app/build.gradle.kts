@@ -158,15 +158,15 @@ kapt {
 // Force consistent dependency versions to avoid conflicts
 configurations.all {
     resolutionStrategy {
-        force("androidx.constraintlayout:constraintlayout:2.1.4")
+        force("androidx.constraintlayout:constraintlayout:2.2.2")
     }
 }
 
 dependencies {
     // Core Android dependencies
     implementation(libs.androidx.core.ktx)
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("androidx.appcompat:appcompat:1.8.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
     implementation("androidx.cardview:cardview:1.0.0")
 
     // Material Design
@@ -177,12 +177,12 @@ dependencies {
     
     // SQLCipher - for encrypted Room database
     implementation("net.zetetic:android-database-sqlcipher:4.5.4")
-    implementation("androidx.sqlite:sqlite-ktx:2.4.0")
+    implementation("androidx.sqlite:sqlite-ktx:2.7.0")
     
     // Room - for log queue persistence
-    implementation("androidx.room:room-runtime:2.6.1")
-    implementation("androidx.room:room-ktx:2.6.1")
-    kapt("androidx.room:room-compiler:2.6.1")
+    implementation("androidx.room:room-runtime:2.8.4")
+    implementation("androidx.room:room-ktx:2.8.4")
+    kapt("androidx.room:room-compiler:2.8.4")
     
     // WorkManager - for scheduled log uploads
     implementation("androidx.work:work-runtime-ktx:2.9.0")
@@ -216,8 +216,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
-    implementation("androidx.activity:activity-ktx:1.8.2")
-    implementation("androidx.fragment:fragment-ktx:1.6.2")
+    implementation("androidx.activity:activity-ktx:1.13.0")
+    implementation("androidx.fragment:fragment-ktx:1.9.0")
 
     // QR Code dependencies
     implementation("com.google.zxing:core:3.5.2")
@@ -239,8 +239,8 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.mockito.core)
     testImplementation(libs.mockito.kotlin)
-    testImplementation("androidx.test:core:1.5.0")
-    testImplementation("androidx.test.ext:junit:1.1.5")
+    testImplementation("androidx.test:core:1.7.0")
+    testImplementation("androidx.test.ext:junit:1.3.0")
     testImplementation("org.robolectric:robolectric:4.10.3")
     
     // Modern Testing Libraries
